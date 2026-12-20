@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawn Patrol — Ring Runner</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js" } }
+</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+
+<!-- HUD -->
+<div id="hud" class="hidden">
+  <div id="compass-wrap"><canvas id="compass" width="420" height="44"></canvas></div>
+  <div id="horizon-wrap"><canvas id="horizon" width="150" height="150"></canvas></div>
+
+  <div class="panel" id="panel-left">
+    <div class="label">AIRSPEED</div>
+    <div class="big"><span id="speed">0</span><span class="unit"> kt</span></div>
+    <div class="label">ALTITUDE</div>
+    <div class="big"><span id="alt">0</span><span class="unit"> ft</span></div>
+    <div class="label">VERT SPEED</div>
+    <div class="mid"><span id="vspeed">0</span> ft/min</div>
+  </div>
+
+  <div class="panel" id="panel-right">
+    <div class="label">THROTTLE</div>
+    <div class="bar"><div id="throttle-bar"></div></div>
+    <div class="label">FUEL</div>
+    <div class="bar fuel"><div id="fuel-bar"></div></div>
+    <div class="label">HULL</div>
+    <div class="bar hull"><div id="hull-bar"></div></div>
+    <div class="label">GEAR <span id="gear" class="ok">DOWN</span> · FLAPS <span id="flaps">UP</span></div>
+  </div>
+
+  <div class="panel" id="panel-mission">
+    <div id="mission-title">RING RUNNER</div>
+    <div id="mission-text">Take off and fly through the golden ring</div>
+    <div id="score-line">SCORE <span id="score">0</span> · RINGS <span id="rings">0/10</span> · <span id="timer">0:00</span></div>
+  </div>
+
+  <div id="warning" class="hidden"></div>
+  <div id="banner" class="hidden"></div>
+  <div id="target-arrow">➤</div>
+</div>
+
+<!-- Start / pause / end overlay -->
+<div id="overlay">
+  <div id="overlay-card">
+    <h1>DAWN PATROL</h1>
+    <h2>RING RUNNER</h2>
+    <p class="tagline">Thread ten sky-rings over Aurora Island at sunrise,<br>then bring her home and grease the landing.</p>
+    <div class="controls">
+      <div><kbd>W</kbd>/<kbd>S</kbd> throttle</div>
+      <div><kbd>↑</kbd><kbd>↓</kbd> pitch</div>
+      <div><kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd>/<kbd>D</kbd> roll</div>
+      <div><kbd>Q</kbd>/<kbd>E</kbd> rudder</div>
+      <div><kbd>Mouse</kbd> gentle steering</div>
+      <div><kbd>G</kbd> gear · <kbd>F</kbd> flaps · <kbd>B</kbd> brake</div>
+      <div><kbd>C</kbd> camera · <kbd>P</kbd> pause · <kbd>R</kbd> restart</div>
+      <div>Drag to look around · wheel to zoom</div>
+    </div>
+    <button id="start-btn">▶ &nbsp;START ENGINE</button>
+    <p class="fine">Watch your fuel and hull. Stall speed ≈ 55 kt. Land gently on the runway for a bonus.</p>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
