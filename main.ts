@@ -1,4 +1,4 @@
-// Dawn Patrol — Ring Runner entry (best flight game bounty) (Node 22, standard library only): the game is this directory's
+// Dawn Patrol — Ring Runner: an original dawn island flight game with ring-course missions, authored for the best flight game bounty (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the

@@ -76,3 +76,9 @@ screenshots/           rendered captures for the bounty dossier
   stabilised approach touches down "firm" on the runway.
 - Screenshots: staged scenes are ready via `?shot=1..4`; capture pending a
   headless browser (see task report).
+
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/yuanb0821-cmyk/dawn-patrol-ring-runner/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/yuanb0821-cmyk/dawn-patrol-ring-runner/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
+Entry for the make.fun bounty: https://make.fun/bounty/best-flight-game-20261219-1200
